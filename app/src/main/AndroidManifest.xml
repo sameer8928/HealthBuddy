@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission
+        android:name="android.permission.READ_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32" />
+    <uses-permission
+        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.HealthBuddy">
+        <activity
+            android:name=".Omega3"
+            android:exported="false" />
+        <activity
+            android:name=".Vitaminc"
+            android:exported="false" />
+        <activity
+            android:name=".Vitamind"
+            android:exported="false" />
+        <activity
+            android:name=".Iron"
+            android:exported="false" />
+        <activity
+            android:name=".Calcium"
+            android:exported="false" />
+        <activity
+            android:name=".Fibre"
+            android:exported="false" />
+        <activity
+            android:name=".Antioxidants"
+            android:exported="false" />
+        <activity
+            android:name=".Minerals"
+            android:exported="false" />
+        <activity
+            android:name=".Vitamins"
+            android:exported="false" />
+        <activity
+            android:name=".Fats"
+            android:exported="false" />
+        <activity
+            android:name=".Carbs"
+            android:exported="false" />
+        <activity
+            android:name=".Protein"
+            android:exported="false" />
+        <activity
+            android:name=".NutritionChart"
+            android:exported="false" />
+        <activity
+            android:name=".Dieticians"
+            android:exported="false" />
+        <activity
+            android:name=".Profile"
+            android:exported="false" />
+        <activity
+            android:name=".Exercisefour"
+            android:exported="false" />
+        <activity
+            android:name=".Exercisethree"
+            android:exported="false" />
+        <activity
+            android:name=".Exercisetwo"
+            android:exported="false" />
+        <activity
+            android:name=".StartWorkAct"
+            android:exported="false" />
+        <activity
+            android:name=".Exercise"
+            android:exported="false" />
+        <activity
+            android:name=".Planfive"
+            android:exported="false" />
+        <activity
+            android:name=".Planfour"
+            android:exported="false" />
+        <activity
+            android:name=".Planthree"
+            android:exported="false" />
+        <activity
+            android:name=".Plantwo"
+            android:exported="false" />
+        <activity
+            android:name=".Planone"
+            android:exported="false" />
+        <activity
+            android:name=".BMICalculator"
+            android:exported="false" />
+        <activity
+            android:name=".Dashboard"
+            android:exported="false" />
+        <activity
+            android:name=".ForgotPassword"
+            android:exported="false" />
+        <activity
+            android:name=".Signup"
+            android:exported="false" />
+        <activity
+            android:name=".Login"
+            android:exported="false" />
+        <activity
+            android:name=".Onboarding"
+            android:exported="false" />
+        <activity
+            android:name=".MainScreen"
+            android:exported="false" />
+        <activity
+            android:name=".SplashScreen"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>
